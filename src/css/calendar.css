@@ -19,13 +19,13 @@
 .control-button {
     background: none;
     border: 1px solid #ccc;
-    color: var(--color-text-light, #495057);
+    color: var(--color-text-light);
     padding: 5px 10px;
     font-weight: 400;
     border-radius: 6px;
 }
 .control-button:hover {
-    background-color: #f0f0f0;
+    background-color: var(--color-background-start);
 }
 
 #calendar-grid {
@@ -63,7 +63,7 @@
 
 .day-cell.today {
     background-color: var(--color-primary);
-    color: white;
+    color: var(--color-card-bg);
     font-weight: 700;
     box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
 }
