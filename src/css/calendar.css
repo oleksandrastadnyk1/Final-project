@@ -1,0 +1,69 @@
+.calendar-section {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+#calendar-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#currentMonthYear {
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.control-button {
+    background: none;
+    border: 1px solid #ccc;
+    color: var(--color-text-light, #495057);
+    padding: 5px 10px;
+    font-weight: 400;
+    border-radius: 6px;
+}
+.control-button:hover {
+    background-color: #f0f0f0;
+}
+
+#calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    text-align: center;
+}
+
+.day-name {
+    font-weight: 600;
+    color: var(--color-secondary);
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.day-cell {
+    padding: 10px 5px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+    font-weight: 500;
+    cursor: default;
+    opacity: 1; 
+}
+
+.day-cell.current-month {
+    background-color: #e9ecef;
+}
+
+.day-cell.other-month {
+    color: #b0b0b0;
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.day-cell.today {
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
