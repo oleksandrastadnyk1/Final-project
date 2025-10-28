@@ -18,7 +18,7 @@
 }
 
 .list-header h4 {
-    color: var(--color-text-light, #495057);
+    color: var(--color-text-light);
     font-weight: 600;
     font-size: 18px;
 }
